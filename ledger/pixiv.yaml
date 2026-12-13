@@ -20,7 +20,7 @@ company_boundary:
 fiscal_year: 2026
 focus: 両方
 created_at: 2026-08-15
-updated_at: 2026-08-15
+updated_at: 2026-12-13
 phases:
   ir: done
   recruit: done
@@ -275,3 +275,15 @@ items:
     source: https://www.pixiv.co.jp/ のグローバルナビゲーション（2026-08-15確認）
     via: コーポレートサイト各ページ取得時に共通ナビゲーションのリンク先を確認
     note: 非上場のため有報・IRリンクなし
+  - id: recruit-2028-tokyo-office
+    phase: recruit
+    store: mdx
+    topic: 東京オフィス移転と2028年度新卒の勤務地
+    status: done
+    value: 2026-10-26に東京オフィスを移転。2028年度新卒の3職種の勤務地は東京都豊島区西池袋3丁目28-13。
+    subject: ピクシブ株式会社（2028年度新卒）
+    as_of: 2026-12-13
+    unit: ""
+    source: https://www.pixiv.co.jp/2026/10/26/120000 ／ https://hrmos.co/pages/pixiv/jobs/22012028 ／ https://hrmos.co/pages/pixiv/jobs/22022028 ／ https://hrmos.co/pages/pixiv/jobs/22032028
+    via: 公式移転告知およびエンジニア・ビジネス・プロダクトデザイナーの公式求人票
+    note: 台帳の2026-08-15確認分にある千駄ヶ谷は移転前の所在地。
